@@ -1,7 +1,7 @@
 {
   "name": "RSVP seat decision",
   "shortName": "RSVP",
-  "live": "https://humuhumu33.github.io/prism-rsvp-seat/",
+  "live": "https://trinityinvestor.github.io/prism-rsvp-seat/",
   "purpose": "Decide whether an RSVP holds a confirmed seat, joins the waitlist, or needs none. Send attending, party or seats, separated by spaces; it answers confirmed, waitlist or none, and invalid request for anything else.",
   "inputLabel": "Request: attending party seats",
   "placeholder": "yes 2 5",
@@ -78,13 +78,13 @@
   "attestations": {
     "proof": {
       "id": "not recorded: the proof ran in the SDK image, not on the UOR MCP server",
-      "url": "https://github.com/humuhumu33/prism-rsvp-seat/actions/workflows/bootstrap.yml"
+      "url": "https://github.com/trinityinvestor/prism-rsvp-seat/actions/workflows/bootstrap.yml"
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-rsvp-seat/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-rsvp-seat/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-rsvp-seat",
-  "report": "https://github.com/humuhumu33/prism-rsvp-seat/blob/main/TEMPLATE-VERIFICATION.md"
+  "repository": "https://github.com/trinityinvestor/prism-rsvp-seat",
+  "report": "https://github.com/trinityinvestor/prism-rsvp-seat/blob/main/TEMPLATE-VERIFICATION.md"
 }
